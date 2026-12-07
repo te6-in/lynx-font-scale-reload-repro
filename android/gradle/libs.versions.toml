@@ -1,0 +1,12 @@
+[versions]
+agp = "8.5.0"
+kotlin = "1.9.0"
+lynx = "4.2.0"
+
+[libraries]
+lynx = { group = "org.lynxsdk.lynx", name = "lynx", version.ref = "lynx" }
+lynx-service-log = { group = "org.lynxsdk.lynx", name = "lynx-service-log", version.ref = "lynx" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+jetbrains-kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
