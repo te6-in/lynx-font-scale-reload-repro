@@ -10,6 +10,7 @@ import com.lynx.tasm.LynxViewBuilder
 
 private const val BUNDLE = "main.lynx.bundle"
 private const val HOST_FONT_SCALE = 0.88f
+private const val CHANGED_FONT_SCALE = 1.2f
 
 class MainActivity : Activity() {
     private lateinit var root: LinearLayout
@@ -31,6 +32,10 @@ class MainActivity : Activity() {
         root.addView(button("3. Recreate the view, toggling builder.setFontScale($HOST_FONT_SCALE)") {
             alsoSetBuilderFontScale = !alsoSetBuilderFontScale
             createLynxView()
+        })
+        root.addView(button("4. Call updateFontScale($CHANGED_FONT_SCALE), like a later text size change") {
+            lynxView?.updateFontScale(CHANGED_FONT_SCALE)
+            render("updateFontScale($CHANGED_FONT_SCALE) called")
         })
         setContentView(root)
         createLynxView()

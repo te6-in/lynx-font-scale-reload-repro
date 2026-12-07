@@ -34,5 +34,9 @@ Android 17 emulator, system font scale 1.0, Lynx 4.2.0.
 | 2. Call `updateFontScale(0.88)` again | not set | 0.862 |
 | 3. Recreate the view with `setFontScale(0.88)` (first load) | 0.88 | 0.862 |
 | 1. Load the template again into the same LynxView | 0.88 | 0.862 |
+| 4. Call `updateFontScale(1.2)`, like a later text size change | 0.88 | 1.187 |
+| 1. Load the template again into the same LynxView | 0.88 | **0.862** |
+
+Setting the builder's font scale keeps the first value across loads, but a scale passed later with `updateFontScale()` is still lost on the next load.
 
 The same happens on iOS in our app (Lynx 4.1.0). LynxExplorer does not reproduce it because it never calls `updateFontScale()`, so text is always at scale 1.0 there.
