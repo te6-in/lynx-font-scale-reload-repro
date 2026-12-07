@@ -1,5 +1,7 @@
 import { root, useState } from "@lynx-js/react";
 
+import "./index.css";
+
 type LayoutEvent = { detail: { width: number; height: number } };
 
 function MeasuredText({ unit, onWidth }: { unit: "px" | "sp"; onWidth: (width: number) => void }) {
@@ -30,6 +32,10 @@ function App() {
       <MeasuredText unit="sp" onWidth={setSp} />
       <text style={{ fontSize: "16px", fontWeight: "bold" }}>{`16sp width / 16px width = ${ratio}`}</text>
       <text style={{ fontSize: "12px" }}>{`px ${px.toFixed(2)}, sp ${sp.toFixed(2)}`}</text>
+      <view className="scheme-box" style={{ marginTop: "16px", padding: "8px" }}>
+        <text className="scheme-light" style={{ fontSize: "14px", color: "#000000" }}>prefers-color-scheme: light</text>
+        <text className="scheme-dark" style={{ fontSize: "14px", color: "#ffffff" }}>prefers-color-scheme: dark</text>
+      </view>
     </view>
   );
 }

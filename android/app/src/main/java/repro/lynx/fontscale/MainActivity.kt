@@ -5,6 +5,7 @@ import android.os.Bundle
 import android.widget.Button
 import android.widget.LinearLayout
 import android.widget.TextView
+import com.lynx.tasm.LynxColorScheme
 import com.lynx.tasm.LynxView
 import com.lynx.tasm.LynxViewBuilder
 
@@ -36,6 +37,10 @@ class MainActivity : Activity() {
         root.addView(button("4. Call updateFontScale($CHANGED_FONT_SCALE), like a later text size change") {
             lynxView?.updateFontScale(CHANGED_FONT_SCALE)
             render("updateFontScale($CHANGED_FONT_SCALE) called")
+        })
+        root.addView(button("5. Call updateColorScheme(DARK)") {
+            lynxView?.updateColorScheme(LynxColorScheme.DARK)
+            render("updateColorScheme(DARK) called")
         })
         setContentView(root)
         createLynxView()

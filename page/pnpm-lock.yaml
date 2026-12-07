@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  '@lynx-js/tasm': 0.0.53
+
 importers:
 
   .:
@@ -219,8 +222,8 @@ packages:
     resolution: {integrity: sha512-rqlARQzsMeCmFfhaQQYjMJFq69VxVSqL21nUXbyiHoxiUwx91pWj+cvuipDPd6sLpcBkec8v+CM6D/FL7hWCGw==}
     engines: {node: '>=18'}
 
-  '@lynx-js/tasm@0.0.49':
-    resolution: {integrity: sha512-sI+xmLXaMvXWFN5n47kYNHFEMIEpkrz/bVvU2GwvhB26lXfYPdSNedE3bh85vfW/vAmYsB/TbKwtiNhXgN3LDw==}
+  '@lynx-js/tasm@0.0.53':
+    resolution: {integrity: sha512-P4b16NDniUC5IQ5lHxXvXFb+rK9nQtFMBNUXV2UQydIJlxun1XKWZk6Rm/GoKTiQ01rBvxctoxyKu7sLPo0BOw==}
     hasBin: true
 
   '@lynx-js/template-webpack-plugin@0.16.10':
@@ -2084,13 +2087,13 @@ snapshots:
     dependencies:
       '@lynx-js/webpack-runtime-globals': 0.0.9
 
-  '@lynx-js/tasm@0.0.49': {}
+  '@lynx-js/tasm@0.0.53': {}
 
   '@lynx-js/template-webpack-plugin@0.16.10(tslib@2.9.1)':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@lynx-js/css-serializer': 0.1.9
-      '@lynx-js/tasm': 0.0.49
+      '@lynx-js/tasm': 0.0.53
       '@lynx-js/web-core': 0.27.0(tslib@2.9.1)
       '@lynx-js/webpack-runtime-globals': 0.0.9
       '@rspack/lite-tapable': 1.3.0
@@ -2106,7 +2109,7 @@ snapshots:
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@lynx-js/css-serializer': 0.1.9
-      '@lynx-js/tasm': 0.0.49
+      '@lynx-js/tasm': 0.0.53
       '@lynx-js/web-core': 0.26.2(tslib@2.9.1)
       '@lynx-js/webpack-runtime-globals': 0.0.8
       '@rspack/lite-tapable': 1.1.5
